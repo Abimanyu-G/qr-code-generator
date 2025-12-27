@@ -1,0 +1,10 @@
+# Eclipse / STS files
+*.class
+*.project
+*.classpath
+.settings/
+bin/
+target/
+
+# Maven / Java
+*.log
